@@ -35,9 +35,10 @@ by default `S` encodes only non-printable characters.
 
 
 Under these circumstances one could use this type for serializing data:
-    * passing binary data as php string;
-    * bypassing wafs that take effect before unserializing happens.
-    * etc.
+
+* passing binary data as php string;
+* bypassing wafs that take effect before unserializing happens.
+* etc.
 
 Storing binary data directly into python str could be problematic.
 You could use this instead.
